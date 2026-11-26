@@ -1,0 +1,39 @@
+TESTPATIENT, BRAVO
+MRN: 1234567
+Vitals:
+BP 118/72 | Pulse 92 | Temp 100.4 °F (38 °C) (Oral) | Resp 20 | Ht 1.75 m | Wt 70 kg | SpO2 94%
+Patient Vitals for the past 24 hrs:
+Date/Time	Temp	Pulse	Resp	BP	SpO2
+11/26/26 0800	98.6 °F (37 °C)	88	16	120/80	97 %
+11/26/26 0400	99.1 °F (37.3 °C)	95	18	110/70	95 %
+
+I/O last 3 completed shifts:
+In: 2400 [P.O.:1200; I.V.:1200]
+Out: 1800 [Urine:1700; Drains:100]
+
+Recent Labs
+Lab	11/24/26 0430	11/25/26 0500	11/26/26 0510
+WBC	15.2*	13.4*	11.0
+HGB	9.1*	8.8*	8.5*
+PLT	180	195	220
+NA	133*	134*	136
+K	3.2*	3.6	4.1
+CREATININE	1.6*	1.4*	1.1
+
+Lab Results
+Component	Value	Date
+Lipase	240 (H)	11/26/2026
+Procalcitonin	0.8 (H)	11/26/2026
+
+Scheduled Meds:
+ cefTRIAXone 2 g Intravenous Q24H
+ enoxaparin 40 mg Subcutaneous Daily
+ senna 8.6 mg Oral Nightly
+Continuous Infusions:
+ lactated ringers 100 mL/hr
+PRN Meds:
+ oxyCODONE 5 mg Oral Q4H PRN
+ ondansetron 4 mg Intravenous Q6H PRN
+
+Prior to Admission medications
+lisinopril 10 mg tablet Take 1 tablet by mouth daily

@@ -1,0 +1,56 @@
+NAME: [TESTPATIENT, ALPHA]
+MRN: 0000001  Room: 7B-12
+Age: 67 Years
+Weight Measured: 82.4 kg (11/25/26 06:00:00)
+Temperature Oral: 38.4 DegC High (11/25/26 20:00:00)
+Temperature Oral: 37.1 DegC (11/26/26 04:00:00)
+Heart Rate Monitored: 112 bpm High (11/25/26 20:00:00)
+Heart Rate Monitored: 96 bpm (11/26/26 04:00:00)
+Systolic Blood Pressure: 104 mmHg (11/26/26 04:00:00)
+Diastolic Blood Pressure: 62 mmHg (11/26/26 04:00:00)
+Mean Arterial Pressure, Cuff: 76 mmHg (11/26/26 04:00:00)
+Respiratory Rate: 18 br/min (11/26/26 04:00:00)
+O2 Saturation: 95 % (11/26/26 04:00:00)
+Oxygen Therapy: Nasal cannula (11/26/26 04:00:00)
+Oxygen Flow Rate: 2 L/min (11/26/26 04:00:00)
+WBC: 14.2 x10^3/mcL High (11/25/26 05:30:00)
+WBC: 12.1 x10^3/mcL High (11/26/26 05:30:00)
+Hgb: 8.2 g/dL Low (11/26/26 05:30:00)
+Hct: 25.1 % Low (11/26/26 05:30:00)
+Platelet Count: 210 x10^3/mcL (11/26/26 05:30:00)
+Sodium: 135 mmol/L (11/26/26 05:30:00)
+Potassium: 3.3 mmol/L Low (11/26/26 05:30:00)
+Chloride: 101 mmol/L (11/26/26 05:30:00)
+CO2: 22 mmol/L (11/26/26 05:30:00)
+BUN: 18 mg/dL (11/26/26 05:30:00)
+Creatinine: 1.24 mg/dL High (11/26/26 05:30:00)
+Glucose: 142 mg/dL (11/26/26 05:30:00)
+Glucose POC: 188 mg/dL (11/26/26 07:45:00)
+Calcium: 8.1 mg/dL Low (11/26/26 05:30:00)
+Calcium, Ionized: 1.08 mmol/L Low (11/26/26 05:30:00)
+Magnesium Level: 1.6 mg/dL Low (11/26/26 05:30:00)
+Inorganic Phosphorus: 2.0 mg/dL Low (11/26/26 05:30:00)
+Urine pH: 6.0 (11/26/26 05:30:00)
+Lactic Acid: 2.4 mmol/L High (11/26/26 05:30:00)
+INR: 1.3 (11/26/26 05:30:00)
+Medications (5) Active
+acetaminophen 650 mg, Oral, q6hr, PRN pain
+piperacillin-tazobactam 4.5 g, IVPB, q8hr
+heparin 5,000 units, Subcut, q8hr
+norepinephrine 4 mg/250 mL, IV, continuous, titrate
+pantoprazole 40 mg, IV, daily
+DIET ORDER: NPO
+<Intake and Output Start>
+Intake
+Peripheral IV - Volume (mL): 500 mL (11/26/26 02:00:00)
+Nasogastric Nostril, left - Enteral Tube Feed Continuous: 300 mL (11/26/26 04:00:00)
+Oral Intake: 120 mL (11/26/26 06:00:00)
+Output
+Urinary Catheter Output: 350 mL (11/26/26 02:00:00)
+Urinary Catheter Output: 300 mL (11/26/26 06:00:00)
+#1 Other: JP Abdomen right - Surgical Drain, Tube Output: 40 mL (11/26/26 06:00:00)
+<Intake and Output End>
+<HOME MEDICATIONS>
+Active
+metoprolol tartrate 25 mg oral tablet, 1 tab, Oral, BID
+atorvastatin 40 mg oral tablet, 1 tab, Oral, nightly
